@@ -61,6 +61,4 @@ resource "aws_vpc_security_group_ingress_rule" "entrada-efs" {
 
 # Salida
 # No se requiere reglas de salida
-
-
 # Declaracion de los recursos AWS
