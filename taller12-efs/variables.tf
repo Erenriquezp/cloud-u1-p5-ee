@@ -29,3 +29,9 @@ variable "cantidad_instancias" {
   type        = number
   default     = 2
 }
+
+variable "vpc_id" {
+  description = "The VPC ID for the resources"
+  type        = string
+  default     = "vpc-0a144b21b34dcee32"
+}
