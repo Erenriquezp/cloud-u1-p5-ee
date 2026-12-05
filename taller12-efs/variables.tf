@@ -35,3 +35,9 @@ variable "vpc_id" {
   type        = string
   default     = "vpc-0a144b21b34dcee32"
 }
+
+variable "zonas" {
+  description = "Zonas de disponibilidad: un destino de montaje del EFS y una instancia en cada una"
+  type        = list(string)
+  default     = ["us-east-1a", "us-east-1b"]
+}
